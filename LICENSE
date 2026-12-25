@@ -1,7 +1,8 @@
-MotionSites Web Builder — Claude skill
+MotionSites Cinematic Web Builder: Claude skills
 
-1. Skill instructions, references and scripts (everything except the folders
-   "examples" and "media") are released under the MIT License:
+1. Everything except the Web Builder skill's folders "examples" and "media"
+   is released under the MIT License. That includes the cinematic scroll and
+   walk-in skills with their prompts:
 
    Copyright (c) 2026 MotionSites
 
@@ -23,7 +24,7 @@ MotionSites Web Builder — Claude skill
    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
    SOFTWARE.
 
-2. The example prompts (folder "examples") and the media they reference
+2. The Web Builder's example prompts (folder "examples") and the media they reference
    (folder "media" and the linked videos and images) are © MotionSites,
    https://motionsites.ai. You may use them to build websites, including for
    clients, with this skill. You may not resell or redistribute them as a

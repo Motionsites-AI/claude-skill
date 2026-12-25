@@ -21,6 +21,8 @@ Settle quickly, without a round of questions:
 
 Ask only when you truly can't proceed (for example, the real name of their company). Otherwise choose, and say what you chose in one line.
 
+**Two special cases, when these skills are available to you:** if the user wants scrolling to play a film or tell a story, use `cinematic-scroll-websites` instead. If they want visitors to walk into a real place (a shop, gym, cafe, hotel), use `walk-in`. Everything else stays here.
+
 ### 2. Pick ONE reference design
 The reference decides how good the page will be, so choose carefully.
 

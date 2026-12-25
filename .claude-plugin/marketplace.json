@@ -1,6 +1,6 @@
 {
   "name": "motionsites",
-  "description": "Free Claude skills from MotionSites for building award-level websites.",
+  "description": "Free Claude skills from MotionSites for building websites that feel like a movie.",
   "owner": {
     "name": "MotionSites",
     "url": "https://motionsites.ai"
@@ -9,7 +9,7 @@
     {
       "name": "motionsites-web-builder",
       "source": "./plugins/motionsites-web-builder",
-      "description": "Build award-level, cinematic landing pages and hero sections instead of average AI layouts.",
+      "description": "Build websites that feel like a movie: cinematic scroll websites, walk-in websites and award-level landing pages. Three skills, 31 MotionSites designs with their full build prompts, 76 free background videos and 55+ technique recipes.",
       "author": {
         "name": "MotionSites"
       },

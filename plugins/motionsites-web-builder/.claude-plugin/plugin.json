@@ -1,7 +1,7 @@
 {
   "name": "motionsites-web-builder",
-  "description": "Build cinematic, award-level landing pages and hero sections from real MotionSites designs: 16 hand-picked designs to start from, 76 free background videos plus a media shelf, 55+ technique recipes, and a quick screenshot-and-fix step.",
-  "version": "2.0.0",
+  "description": "Build websites that feel like a movie: cinematic scroll websites, walk-in websites and award-level landing pages. Three skills, 31 MotionSites designs with their full build prompts, 76 free background videos and 55+ technique recipes.",
+  "version": "3.0.0",
   "author": {
     "name": "MotionSites",
     "url": "https://motionsites.ai"
@@ -10,6 +10,11 @@
   "keywords": [
     "web design",
     "landing page",
+    "cinematic",
+    "scroll animation",
+    "scrollytelling",
+    "virtual tour",
+    "3d",
     "hero section",
     "awwwards",
     "skill"
