@@ -1,13 +1,13 @@
 ---
 name: walk-in
-description: Build a "walk-in website": a site whose first screen walks the visitor into a real place (a shop, cafe, gym, salon, hotel, showroom, gallery, building) by scrolling or dragging, instead of showing them a photo. Starts from six finished open-source walk-in sites and their full build prompts. Use this whenever the user wants a website for a physical place or local business and wants it to feel immersive, cinematic, 3D, like a tour, a walkthrough or a fly-through, or asks for a scroll-driven video hero, "walk into my shop", "virtual tour landing page", or anything similar, even if they never say "walk-in".
+description: Build a "walk-in website": a site whose first screen walks the visitor into a real place (a shop, cafe, gym, salon, hotel, showroom, gallery, building) by scrolling or dragging, instead of showing them a photo. Starts from seven finished open-source walk-in sites and their full build prompts. Use this whenever the user wants a website for a physical place or local business and wants it to feel immersive, cinematic, 3D, like a tour, a walkthrough or a fly-through, or asks for a scroll-driven video hero, "walk into my shop", "virtual tour landing page", or anything similar, even if they never say "walk-in".
 ---
 
 # Walk-In
 
 A walk-in website opens on the outside of a place and lets the visitor move into it: down the aisle, through the door, up the tower. Scrolling is walking. It works because people judge a place by being in it, and a photo grid never gives them that.
 
-The trick is not 3D modelling. Almost every site here is a short film of a camera move, decoded frame by frame and tied to the scroll position, with the page's text and buttons placed over it at the right moments. This skill gives you six finished examples of that, with the exact prompt that builds each one. Your job is to pick the closest one and make it the user's place.
+The trick is not 3D modelling. Almost every site here is a short film of a camera move, decoded frame by frame and tied to the scroll position, with the page's text and buttons placed over it at the right moments. This skill gives you seven finished examples of that, with the exact prompt that builds each one. Your job is to pick the closest one and make it the user's place.
 
 ## Workflow
 
@@ -30,6 +30,7 @@ Read the row, then pick the one whose *walk* matches, not the one whose industry
 | **Chaverse Tea House** | A short film plays once on load and walks in, then lands on a product slider. No scroll scrubbing. | Restaurants, cafes, bars, brands with a few signature products. The lightest to build. | `references/prompts/chaverse-tea-house.md` |
 | **Ghost Gallery** | A real 3D room (three.js): walk a curved hall by scroll or drag, click an item to open it, add to bag. | Galleries, print shops, portfolios, small stores with 6 to 20 items. Needs only pictures of the items, no film. | `references/prompts/ghost-gallery.md` |
 | **Bakery Tour** | Free movement between rooms with a minimap, and live switches that change the scene (lights, ovens). | When the place itself is the product and the user wants an interactive tour. The most work. | `references/prompts/bakery-tour.md` |
+| **Climbing Gym** | The same free movement as Bakery Tour, through a climbing gym: a dollhouse with the roof off, five live switches (lights, holds, front door), then a walk through five stops with W/S or the scroll wheel. Dots on walls, classes and gear build a day pass. | An interactive tour of a gym, club, studio or shop with several rooms, where visitors put together a pass, a class or an order. As much work as Bakery Tour. | `references/prompts/climbing-gym.md` |
 
 Tie-breaks: a place that takes bookings or has a price list goes to Barbershop Walk-In; a place with a few signature products goes to Chaverse Tea House. Say which one you picked and why in one line. If nothing fits, use Barbershop Walk-In.
 

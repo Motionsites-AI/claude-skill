@@ -15,7 +15,7 @@ A phone walk-through works if it is one steady forward move with no cuts.
 - Photos of the place become the stops' stills, the story picture and the service cards.
 
 ## B. Generate it
-This is how the six references were made.
+This is how the seven references were made.
 1. **Stills first.** Make one picture per stop, all in the same style: same lens, same light, same time of day, same materials. For example: street front at night, doorway, the aisle, the chair. Make them 16:9, about 2700×1520.
 2. **Then clips between stills.** Use an image-to-video model that accepts a **start frame and an end frame**. Clip k starts on still k and ends on still k+1. Ask for "one continuous forward camera move, no cuts, no people walking through the frame", 4 to 6 seconds, 1920×1080.
 3. **Check the joins.** Compare each clip's last frame with the next clip's first frame. If they differ, regenerate; a visible jump at a join ruins the walk.
@@ -25,7 +25,7 @@ This is how the six references were made.
 If you cannot generate media yourself, write the user a short shot list: one line per still and one per clip, ready to paste into their image and video tools.
 
 ## C. Stand-in media (so there is a working site today)
-The six reference repositories are MIT licensed, pictures and films included. Build with a reference's media from
+The seven reference repositories are MIT licensed, pictures and films included. Build with a reference's media from
 `https://motionsites-ai.github.io/<reference>/assets/<file>` (the exact files are listed in its prompt), get the site working, then swap in the user's media when it exists.
 
 A stand-in is from another business, so handle it honestly:

@@ -4,7 +4,7 @@
 
 Burgers that float apart as you scroll. Shops you walk into from the street. Landing pages that look like a studio made them. Tell Claude what your business is, and it starts from a real, finished [MotionSites](https://motionsites.ai/?utm_source=github&utm_medium=claude-skill&utm_campaign=web-builder) design and makes it yours.
 
-**3 skills. 31 designs with their full prompts. One free install.** [Install it ↓](#install)
+**3 skills. 32 designs with their full prompts. One free install.** [Install it ↓](#install)
 
 | Skill | What it builds |
 |---|---|
@@ -91,7 +91,7 @@ One long pull back: every picture turns out to be inside a bigger one.<br>
 
 ## Walk-In Websites
 
-One scroll and your customers are inside: down the aisle, through the doors, up the tower. Six finished sites, open source with their code, pictures and films:
+One scroll and your customers are inside: down the aisle, through the doors, up the tower. Seven finished sites, open source with their code, pictures and films:
 
 <table>
 <tr>
@@ -134,6 +134,14 @@ Scrolling walks you from the night street, through the brass doors and down the 
 <b>Alpine Tower Ride</b><br>
 Scrolling rides the elevator of an alpine tower, from the lobby to the penthouse and the rooftop pool.<br>
 <a href="https://motionsites.ai/design/alpine-tower-ride?utm_source=github&amp;utm_medium=claude-skill&amp;utm_campaign=web-builder">See it live</a> · <a href="https://github.com/Motionsites-AI/alpine-tower-ride">Code</a> · <a href="https://github.com/Motionsites-AI/alpine-tower-ride/blob/main/PROMPT.md">Prompt</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://motionsites-ai.github.io/climbing-gym/"><img src="docs/climbing-gym.webp" alt="Climbing Gym: a walk through a climbing gym with a boulder cave, a lead wall and switches"></a>
+<b>Climbing Gym</b><br>
+Open a climbing gym like a dollhouse, switch the lights and holds, then walk in wall by wall and build a day pass.<br>
+<a href="https://motionsites-ai.github.io/climbing-gym/">See it live</a> · <a href="https://github.com/Motionsites-AI/climbing-gym">Code</a> · <a href="https://github.com/Motionsites-AI/climbing-gym/blob/main/PROMPT.md">Prompt</a>
 </td>
 </tr>
 </table>
@@ -221,7 +229,7 @@ Each skill also has its own page: [Cinematic Scroll Websites](https://github.com
 
 ## Want the full library?
 
-These 31 designs are a free taste. **[MotionSites Unlimited](https://motionsites.ai/unlimited?utm_source=github&utm_medium=claude-skill&utm_campaign=web-builder&utm_content=readme)** unlocks:
+These 32 designs are a free taste. **[MotionSites Unlimited](https://motionsites.ai/unlimited?utm_source=github&utm_medium=claude-skill&utm_campaign=web-builder&utm_content=readme)** unlocks:
 - **1,000+ prompts, 3D sites and templates,** ready for Claude, Lovable, Bolt, v0 and Cursor
 - **Every animated background** and **section prompts** (features, pricing, footers and more)
 - **The [MotionSites MCP](https://motionsites.ai/mcp?utm_source=github&utm_medium=claude-skill&utm_campaign=web-builder),** so Claude can search and pull any design straight into your build
