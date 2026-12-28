@@ -4,12 +4,13 @@
 
 Burgers that float apart as you scroll. Shops you walk into from the street. Landing pages that look like a studio made them. Tell Claude what your business is, and it starts from a real, finished [MotionSites](https://motionsites.ai/?utm_source=github&utm_medium=claude-skill&utm_campaign=web-builder) design and makes it yours.
 
-**3 skills. 32 designs with their full prompts. One free install.** [Install it ↓](#install)
+**4 skills. 39 designs with their full prompts. One free install.** [Install it ↓](#install)
 
 | Skill | What it builds |
 |---|---|
 | [**Cinematic Scroll Websites**](#cinematic-scroll-websites) | Websites that play like a film as you scroll |
 | [**Walk-In Websites**](#walk-in-websites) | Websites people walk into: your shop, gym, cafe or hotel |
+| [**3D Websites**](#3d-websites) | Websites with a live 3D scene people can turn, scroll through or play with |
 | [**Web Builder**](#web-builder) | Award-level landing pages, heroes and portfolios |
 
 ## Cinematic Scroll Websites
@@ -148,6 +149,69 @@ Open a climbing gym like a dollhouse, switch the lights and holds, then walk in 
 
 Want one of these as it is? Tell your agent: *"Clone https://github.com/Motionsites-AI/barbershop-walk-in and preview it."*
 
+## 3D Websites
+
+Real 3D in the browser: products that open up as you scroll, a bottle that bends the page behind it, an ocean you can ride. Eight finished sites, open source with their code, models and pictures:
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://motionsites-ai.github.io/big-wave-rider/"><img src="docs/big-wave-rider.webp" alt="Big Wave Rider: a jet ski rider in front of a giant turquoise wave"></a>
+<b>Big Wave Rider</b><br>
+A jet ski over giant waves in a live ocean. Press Play and ride it yourself.<br>
+<a href="https://motionsites-ai.github.io/big-wave-rider/">See it live</a> · <a href="https://github.com/Motionsites-AI/big-wave-rider">Code</a> · <a href="https://github.com/Motionsites-AI/big-wave-rider/blob/main/PROMPT.md">Prompt</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://motionsites-ai.github.io/hot-sauce/"><img src="docs/hot-sauce.webp" alt="Hot Sauce: a glass bottle of hot sauce lying in front of giant black letters on yellow"></a>
+<b>Hot Sauce</b><br>
+One glass bottle stays in the middle while the page scrolls behind it, bending through the sauce.<br>
+<a href="https://motionsites-ai.github.io/hot-sauce/">See it live</a> · <a href="https://github.com/Motionsites-AI/hot-sauce">Code</a> · <a href="https://github.com/Motionsites-AI/hot-sauce/blob/main/PROMPT.md">Prompt</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://motionsites-ai.github.io/auvane-hearing-aids/"><img src="docs/auvane-hearing-aids.webp" alt="Auvane: two pearl hearing aids in their open charging case on a dark page"></a>
+<b>Auvane Hearing Aids</b><br>
+A pearl case opens and scrolling takes a pair of hearing aids apart, down to a glowing core.<br>
+<a href="https://motionsites-ai.github.io/auvane-hearing-aids/">See it live</a> · <a href="https://github.com/Motionsites-AI/auvane-hearing-aids">Code</a> · <a href="https://github.com/Motionsites-AI/auvane-hearing-aids/blob/main/PROMPT.md">Prompt</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://motionsites-ai.github.io/blood-lab/"><img src="docs/blood-lab.webp" alt="Blood Lab: red blood cells streaming past the camera behind the headline"></a>
+<b>Blood Lab</b><br>
+Red blood cells stream past and bump into each other, then the scene shrinks into a full landing page.<br>
+<a href="https://motionsites-ai.github.io/blood-lab/">See it live</a> · <a href="https://github.com/Motionsites-AI/blood-lab">Code</a> · <a href="https://github.com/Motionsites-AI/blood-lab/blob/main/PROMPT.md">Prompt</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://motionsites-ai.github.io/vhs-archive/"><img src="docs/vhs-archive.webp" alt="VHS Archive: a curved shelf of worn VHS tapes with one cover facing the viewer"></a>
+<b>VHS Archive</b><br>
+Drag through a curved shelf of VHS tapes and open one for its story. No library at all.<br>
+<a href="https://motionsites-ai.github.io/vhs-archive/">See it live</a> · <a href="https://github.com/Motionsites-AI/vhs-archive">Code</a> · <a href="https://github.com/Motionsites-AI/vhs-archive/blob/main/PROMPT.md">Prompt</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://motionsites-ai.github.io/feather-atlas/"><img src="docs/feather-atlas.webp" alt="Feather Atlas: a 3D kingfisher with open wings beside its field notes"></a>
+<b>Feather Atlas</b><br>
+Turn and zoom a hoopoe and a kingfisher, with their facts beside them.<br>
+<a href="https://motionsites-ai.github.io/feather-atlas/">See it live</a> · <a href="https://github.com/Motionsites-AI/feather-atlas">Code</a> · <a href="https://github.com/Motionsites-AI/feather-atlas/blob/main/PROMPT.md">Prompt</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://motionsites-ai.github.io/glass-ornaments/"><img src="docs/glass-ornaments.webp" alt="Glass Ornaments: a glass Christmas tree turning in falling snow on black"></a>
+<b>Glass Ornaments</b><br>
+A glass tree in falling snow, then three ornaments tumble in one by one, each with a price and a basket.<br>
+<a href="https://motionsites-ai.github.io/glass-ornaments/">See it live</a> · <a href="https://github.com/Motionsites-AI/glass-ornaments">Code</a> · <a href="https://github.com/Motionsites-AI/glass-ornaments/blob/main/PROMPT.md">Prompt</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://motionsites-ai.github.io/future-fashion/"><img src="docs/future-fashion.webp" alt="Future Fashion: a blue glass figure with a glowing ring for a head above the clouds"></a>
+<b>Future Fashion</b><br>
+A glass figure turns towards the cursor while the headline slides past behind it.<br>
+<a href="https://motionsites-ai.github.io/future-fashion/">See it live</a> · <a href="https://github.com/Motionsites-AI/future-fashion">Code</a> · <a href="https://github.com/Motionsites-AI/future-fashion/blob/main/PROMPT.md">Prompt</a>
+</td>
+</tr>
+</table>
+
 ## Web Builder
 
 Claude picks the design that best fits your brief, makes it yours, builds it, then **looks at a screenshot and fixes what's off**.
@@ -170,16 +234,16 @@ The screenshot step works best with Playwright: `pip install playwright && pytho
 /plugin marketplace add Motionsites-AI/claude-skill
 /plugin install motionsites-web-builder@motionsites
 ```
-You get all three skills. No GitHub SSH key? Use `/plugin marketplace add https://github.com/Motionsites-AI/claude-skill.git` instead.
+You get all four skills. No GitHub SSH key? Use `/plugin marketplace add https://github.com/Motionsites-AI/claude-skill.git` instead.
 
-Already have it? Run this in your terminal to get the two new skills:
+Already have it? Run this in your terminal to get the new skills:
 ```
 claude plugin marketplace update motionsites
 claude plugin update motionsites-web-builder@motionsites
 ```
 
 ### Claude.ai and Claude desktop
-1. Download the skills you want: **[cinematic-scroll-websites.zip](../../releases/latest/download/cinematic-scroll-websites.zip)**, **[walk-in.zip](../../releases/latest/download/walk-in.zip)** and **[motionsites-web-builder.zip](../../releases/latest/download/motionsites-web-builder.zip)**.
+1. Download the skills you want: **[cinematic-scroll-websites.zip](../../releases/latest/download/cinematic-scroll-websites.zip)**, **[walk-in.zip](../../releases/latest/download/walk-in.zip)**, **[3d-website-builder.zip](../../releases/latest/download/3d-website-builder.zip)** and **[motionsites-web-builder.zip](../../releases/latest/download/motionsites-web-builder.zip)**.
 2. In Claude, open **Customize → Skills → + → Create skill → Upload a skill**, choose a zip, and switch the skill on. (Code execution must be enabled in Settings → Capabilities.)
 
 ### Codex, Cursor or any other agent
@@ -190,10 +254,24 @@ Tell it:
 ## Try it
 - *"Make a cinematic scroll website for my coffee roastery."*
 - *"Build a walk-in website for my barbershop, Kings & Co. People should be able to book a cut."*
+- *"Make a 3D website for my perfume. One glass bottle, three scents."*
 - *"Build a landing page hero for a luxury sleep-tracking ring."*
 - *"Here's my current site: make it look award-winning."*
 
 ## Made with one sentence
+
+*"Build a 3D product page for our headphones that shows what's inside as you scroll."* and *"Make a 3D website for my perfume. One glass bottle, three scents."*
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/made-headphones.webp" alt="A headphones website: one ear cup comes apart into ten labelled parts as you scroll">
+</td>
+<td width="50%" valign="top">
+<img src="docs/made-perfume.webp" alt="A perfume website: a ribbed glass bottle bends the giant name behind it">
+</td>
+</tr>
+</table>
 
 *"Make a scroll story website for my watch repair shop."*
 
@@ -225,11 +303,11 @@ Tell it:
 
 The films need a picture and video tool your agent can use, or your own clips. Without one, you still get a working site, plus a list of the pictures and clips to make.
 
-Each skill also has its own page: [Cinematic Scroll Websites](https://github.com/Motionsites-AI/cinematic-scroll) and [Walk-In Skill](https://github.com/Motionsites-AI/walk-in-skill).
+Each skill also has its own page: [Cinematic Scroll Websites](https://github.com/Motionsites-AI/cinematic-scroll), [Walk-In Skill](https://github.com/Motionsites-AI/walk-in-skill) and [3D Website Builder](https://github.com/Motionsites-AI/3d-website-builder).
 
 ## Want the full library?
 
-These 32 designs are a free taste. **[MotionSites Unlimited](https://motionsites.ai/unlimited?utm_source=github&utm_medium=claude-skill&utm_campaign=web-builder&utm_content=readme)** unlocks:
+These 39 designs are a free taste. **[MotionSites Unlimited](https://motionsites.ai/unlimited?utm_source=github&utm_medium=claude-skill&utm_campaign=web-builder&utm_content=readme)** unlocks:
 - **1,000+ prompts, 3D sites and templates,** ready for Claude, Lovable, Bolt, v0 and Cursor
 - **Every animated background** and **section prompts** (features, pricing, footers and more)
 - **The [MotionSites MCP](https://motionsites.ai/mcp?utm_source=github&utm_medium=claude-skill&utm_campaign=web-builder),** so Claude can search and pull any design straight into your build
@@ -238,4 +316,4 @@ These 32 designs are a free taste. **[MotionSites Unlimited](https://motionsites
 👉 **[Go Unlimited](https://motionsites.ai/unlimited?utm_source=github&utm_medium=claude-skill&utm_campaign=web-builder&utm_content=readme)**
 
 ## License
-See [LICENSE](LICENSE). The skills' instructions and code are MIT, and so are the cinematic scroll and walk-in prompts. The Web Builder's example prompts and media remain © MotionSites; you may use them in sites you build with this skill.
+See [LICENSE](LICENSE). The skills' instructions and code are MIT, and so are the cinematic scroll, walk-in and 3D website prompts. The Web Builder's example prompts and media remain © MotionSites; you may use them in sites you build with this skill.
