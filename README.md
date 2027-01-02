@@ -4,13 +4,14 @@
 
 Burgers that float apart as you scroll. Shops you walk into from the street. Landing pages that look like a studio made them. Tell Claude what your business is, and it starts from a real, finished [MotionSites](https://motionsites.ai/?utm_source=github&utm_medium=claude-skill&utm_campaign=web-builder) design and makes it yours.
 
-**4 skills. 39 designs with their full prompts. One free install.** [Install it ↓](#install)
+**5 skills. 46 designs with their full prompts. One free install.** [Install it ↓](#install)
 
 | Skill | What it builds |
 |---|---|
 | [**Cinematic Scroll Websites**](#cinematic-scroll-websites) | Websites that play like a film as you scroll |
 | [**Walk-In Websites**](#walk-in-websites) | Websites people walk into: your shop, gym, cafe or hotel |
 | [**3D Websites**](#3d-websites) | Websites with a live 3D scene people can turn, scroll through or play with |
+| [**Living Dashboards**](#living-dashboards) | Dashboards set in a real moving scene, with controls that work |
 | [**Web Builder**](#web-builder) | Award-level landing pages, heroes and portfolios |
 
 ## Cinematic Scroll Websites
@@ -212,6 +213,64 @@ A glass figure turns towards the cursor while the headline slides past behind it
 </tr>
 </table>
 
+## Living Dashboards
+
+Dashboards that feel alive: the numbers sit in a real moving scene, the controls work, and one click sets off the whole screen. Seven finished ones, open source with their code, pictures and films:
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://motionsites-ai.github.io/dairy-dashboard/"><img src="docs/dairy-dashboard.webp" alt="Dairy Dashboard: a 3D map of a dairy floor with silos, pipes and bottles, machine cards and a temperature curve"></a>
+<b>Dairy Dashboard</b><br>
+Zoom around a living factory floor, open a machine and control it. Push it too far and the alarm goes off.<br>
+<a href="https://motionsites-ai.github.io/dairy-dashboard/">See it live</a> · <a href="https://github.com/Motionsites-AI/dairy-dashboard">Code</a> · <a href="https://github.com/Motionsites-AI/dairy-dashboard/blob/main/PROMPT.md">Prompt</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://motionsites-ai.github.io/vineyard-dashboard/"><img src="docs/vineyard-dashboard.webp" alt="Vineyard Dashboard: dark glass cards with harvest figures over a moving aerial view of autumn vines"></a>
+<b>Vineyard Dashboard</b><br>
+Press Start picking on a field and every card answers in turn, over a moving aerial map.<br>
+<a href="https://motionsites-ai.github.io/vineyard-dashboard/">See it live</a> · <a href="https://github.com/Motionsites-AI/vineyard-dashboard">Code</a> · <a href="https://github.com/Motionsites-AI/vineyard-dashboard/blob/main/PROMPT.md">Prompt</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://motionsites-ai.github.io/smart-home-dashboard/"><img src="docs/smart-home-dashboard.webp" alt="Smart Home Dashboard: frosted glass panels with a thermostat dial, lights and music floating in a sunny living room"></a>
+<b>Smart Home Dashboard</b><br>
+Glass panels float in a sunny room. Drag the brightness and the room behind them really dims.<br>
+<a href="https://motionsites-ai.github.io/smart-home-dashboard/">See it live</a> · <a href="https://github.com/Motionsites-AI/smart-home-dashboard">Code</a> · <a href="https://github.com/Motionsites-AI/smart-home-dashboard/blob/main/PROMPT.md">Prompt</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://motionsites-ai.github.io/parka-3d-dashboard/"><img src="docs/parka-3d-dashboard.webp" alt="Parka 3D Dashboard: a white and navy 3D parka turning inside a blue dashboard of rounded panels"></a>
+<b>Parka 3D Dashboard</b><br>
+Spin a real 3D parka inside the dashboard, then watch it fly into the cart.<br>
+<a href="https://motionsites-ai.github.io/parka-3d-dashboard/">See it live</a> · <a href="https://github.com/Motionsites-AI/parka-3d-dashboard">Code</a> · <a href="https://github.com/Motionsites-AI/parka-3d-dashboard/blob/main/PROMPT.md">Prompt</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://motionsites-ai.github.io/closet-dashboard/"><img src="docs/closet-dashboard.webp" alt="Closet Dashboard: glass cards with shoes, bags and clothes floating in a dark walnut wardrobe"></a>
+<b>Closet Dashboard</b><br>
+Glass cards stand in a walnut wardrobe. Click one and it glides out of the wall.<br>
+<a href="https://motionsites-ai.github.io/closet-dashboard/">See it live</a> · <a href="https://github.com/Motionsites-AI/closet-dashboard">Code</a> · <a href="https://github.com/Motionsites-AI/closet-dashboard/blob/main/PROMPT.md">Prompt</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://motionsites-ai.github.io/hiking-dashboard/"><img src="docs/hiking-dashboard.webp" alt="Hiking Dashboard: cream cards with weather, altitude and trail details over a golden alpine valley with a lake"></a>
+<b>Hiking Dashboard</b><br>
+A drone glides over an alpine valley behind the weather, the route and the altitude.<br>
+<a href="https://motionsites-ai.github.io/hiking-dashboard/">See it live</a> · <a href="https://github.com/Motionsites-AI/hiking-dashboard">Code</a> · <a href="https://github.com/Motionsites-AI/hiking-dashboard/blob/main/PROMPT.md">Prompt</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://motionsites-ai.github.io/weather-dashboard/"><img src="docs/weather-dashboard.webp" alt="Weather Dashboard: frosted glass panels with temperatures over a green storm sky with lightning"></a>
+<b>Weather Dashboard</b><br>
+Frosted glass over a storm, and a week of weather as one line that draws itself. No JavaScript.<br>
+<a href="https://motionsites-ai.github.io/weather-dashboard/">See it live</a> · <a href="https://github.com/Motionsites-AI/weather-dashboard">Code</a> · <a href="https://github.com/Motionsites-AI/weather-dashboard/blob/main/PROMPT.md">Prompt</a>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
+
 ## Web Builder
 
 Claude picks the design that best fits your brief, makes it yours, builds it, then **looks at a screenshot and fixes what's off**.
@@ -234,7 +293,7 @@ The screenshot step works best with Playwright: `pip install playwright && pytho
 /plugin marketplace add Motionsites-AI/claude-skill
 /plugin install motionsites-web-builder@motionsites
 ```
-You get all four skills. No GitHub SSH key? Use `/plugin marketplace add https://github.com/Motionsites-AI/claude-skill.git` instead.
+You get all five skills. No GitHub SSH key? Use `/plugin marketplace add https://github.com/Motionsites-AI/claude-skill.git` instead.
 
 Already have it? Run this in your terminal to get the new skills:
 ```
@@ -243,7 +302,7 @@ claude plugin update motionsites-web-builder@motionsites
 ```
 
 ### Claude.ai and Claude desktop
-1. Download the skills you want: **[cinematic-scroll-websites.zip](../../releases/latest/download/cinematic-scroll-websites.zip)**, **[walk-in.zip](../../releases/latest/download/walk-in.zip)**, **[3d-website-builder.zip](../../releases/latest/download/3d-website-builder.zip)** and **[motionsites-web-builder.zip](../../releases/latest/download/motionsites-web-builder.zip)**.
+1. Download the skills you want: **[cinematic-scroll-websites.zip](../../releases/latest/download/cinematic-scroll-websites.zip)**, **[walk-in.zip](../../releases/latest/download/walk-in.zip)**, **[3d-website-builder.zip](../../releases/latest/download/3d-website-builder.zip)**, **[living-dashboards.zip](../../releases/latest/download/living-dashboards.zip)** and **[motionsites-web-builder.zip](../../releases/latest/download/motionsites-web-builder.zip)**.
 2. In Claude, open **Customize → Skills → + → Create skill → Upload a skill**, choose a zip, and switch the skill on. (Code execution must be enabled in Settings → Capabilities.)
 
 ### Codex, Cursor or any other agent
@@ -255,10 +314,24 @@ Tell it:
 - *"Make a cinematic scroll website for my coffee roastery."*
 - *"Build a walk-in website for my barbershop, Kings & Co. People should be able to book a cut."*
 - *"Make a 3D website for my perfume. One glass bottle, three scents."*
+- *"Make me a cool dashboard for our delivery company, we have 40 vans in the city."*
 - *"Build a landing page hero for a luxury sleep-tracking ring."*
 - *"Here's my current site: make it look award-winning."*
 
 ## Made with one sentence
+
+*"Build a dashboard for my coffee roastery: what's roasting right now, bean stock and today's orders."* and *"Make me a cool dashboard for our delivery company, we have 40 vans in the city."*
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/made-coffee.webp" alt="A coffee roastery dashboard: silos, a blue drum roaster and a bagging line with the live roast curve, bean stock and orders">
+</td>
+<td width="50%" valign="top">
+<img src="docs/made-fleet.webp" alt="A delivery dashboard: vans driving through a city at dusk, six of them stuck on a bridge, with a button to reroute them">
+</td>
+</tr>
+</table>
 
 *"Build a 3D product page for our headphones that shows what's inside as you scroll."* and *"Make a 3D website for my perfume. One glass bottle, three scents."*
 
@@ -303,11 +376,11 @@ Tell it:
 
 The films need a picture and video tool your agent can use, or your own clips. Without one, you still get a working site, plus a list of the pictures and clips to make.
 
-Each skill also has its own page: [Cinematic Scroll Websites](https://github.com/Motionsites-AI/cinematic-scroll), [Walk-In Skill](https://github.com/Motionsites-AI/walk-in-skill) and [3D Website Builder](https://github.com/Motionsites-AI/3d-website-builder).
+Each skill also has its own page: [Cinematic Scroll Websites](https://github.com/Motionsites-AI/cinematic-scroll), [Walk-In Skill](https://github.com/Motionsites-AI/walk-in-skill), [3D Website Builder](https://github.com/Motionsites-AI/3d-website-builder) and [Living Dashboards](https://github.com/Motionsites-AI/living-dashboards).
 
 ## Want the full library?
 
-These 39 designs are a free taste. **[MotionSites Unlimited](https://motionsites.ai/unlimited?utm_source=github&utm_medium=claude-skill&utm_campaign=web-builder&utm_content=readme)** unlocks:
+These 46 designs are a free taste. **[MotionSites Unlimited](https://motionsites.ai/unlimited?utm_source=github&utm_medium=claude-skill&utm_campaign=web-builder&utm_content=readme)** unlocks:
 - **1,000+ prompts, 3D sites and templates,** ready for Claude, Lovable, Bolt, v0 and Cursor
 - **Every animated background** and **section prompts** (features, pricing, footers and more)
 - **The [MotionSites MCP](https://motionsites.ai/mcp?utm_source=github&utm_medium=claude-skill&utm_campaign=web-builder),** so Claude can search and pull any design straight into your build
@@ -316,4 +389,4 @@ These 39 designs are a free taste. **[MotionSites Unlimited](https://motionsites
 👉 **[Go Unlimited](https://motionsites.ai/unlimited?utm_source=github&utm_medium=claude-skill&utm_campaign=web-builder&utm_content=readme)**
 
 ## License
-See [LICENSE](LICENSE). The skills' instructions and code are MIT, and so are the cinematic scroll, walk-in and 3D website prompts. The Web Builder's example prompts and media remain © MotionSites; you may use them in sites you build with this skill.
+See [LICENSE](LICENSE). The skills' instructions and code are MIT, and so are the cinematic scroll, walk-in, 3D website and dashboard prompts. The Web Builder's example prompts and media remain © MotionSites; you may use them in sites you build with this skill.
